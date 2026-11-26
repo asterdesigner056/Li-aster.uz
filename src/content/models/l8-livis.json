@@ -30,7 +30,7 @@
   },
   "card": "assets/img/models/l8-livis/card.png",
   "hero": "assets/img/models/l8-livis/hero.webp",
-  "priceList": { "ru": "price/li-l8-ru.pdf", "uz": "price/li-l8-uz.pdf" },
+  "priceList": { "ru": "price/li-l8-livis-ru.pdf", "uz": "price/li-l8-livis-uz.pdf" },
   "key": [
     {
       "v": "571",
